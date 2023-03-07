@@ -1,0 +1,1 @@
+Bienvennue sur le wiki !
