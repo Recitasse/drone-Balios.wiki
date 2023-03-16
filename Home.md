@@ -14,3 +14,7 @@ La première version du drone devra :
 * Transférer les informations à l'ordinateur pour pouvoir reconstruire la carte en directe
 
 Le budget alloué est de 500€ maximum, la précision et l'opérabilité des capteurs sont donc limités. 
+
+## La v.1.0
+### Les fonctionnalités
+Interface homme-machine : L'opérateur pourra choisir entre 2 modes de commande, le mode manuel, où l'utilisateur pilote le drone avec une contrôleur connecté à l'ordinateur. Et le mode automatique, où le drone planifiera sa trajectoire et évitera les obstacles pour effectuer les relevés.
