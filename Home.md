@@ -6,12 +6,15 @@ L'objectif est de mesurer, relever les emplacements des bîmes le long de la Loi
 ![Bîme de la Loire](http://www.maxousoft.fr/wp-content/uploads/perte-jargeau.jpg)
 Ces formations karstiques seront repérées par le drone par l'utilisation d'un SONAR et d'un module GPS pour les coordonnées.
 
-## Conception
-### La v.1.0
-La première version du drone devra :
-* Être pilotable via une manette
-* Effectuer des relevés automatiquement
-* Transférer les informations à l'ordinateur pour pouvoir reconstruire la carte en directe
+## Résultats attendus
+Soit sur une carte (générée aléatoirement) suivant le chemin (en noir):
+![carte théorique](https://i.imgur.com/Te3BTmG.png)
+On obtiendrait par exemple ces relevés bathymétriques suivant : 
+![relevé bathymétrique](https://i.imgur.com/wKke2Ik.png)
+La reconstruction donnerait donc :
+![carte bathymétrique estimée](https://i.imgur.com/GZ5tkOS.png)
+Soit la comparaison avec la carte théorique :
+![comparaison entre les deux cartes](https://i.imgur.com/pzB98E7.png)
 
 Le budget alloué est de 500€ maximum, la précision et l'opérabilité des capteurs sont donc limités. 
 
